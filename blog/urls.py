@@ -16,8 +16,9 @@ Including another URLconf
 """
 
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path
 
 urlpatterns = [
     path("admin/", admin.site.urls),
+    path("", include("myapp.urls")), # is line se humne blog.myapp ke urls ko include kar diya hai taki jab bhi koi user home page pe jaye to home function call ho jaye
 ]
